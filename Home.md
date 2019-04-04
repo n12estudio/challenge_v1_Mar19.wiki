@@ -23,7 +23,7 @@ Maqueta: https://xd.adobe.com/view/806df7f9-9ea4-4dbe-559a-2d246c0b4c47-f65c/
 
 Password: Challenge19
 
-### Puntos extra:
+### Puntos extra
 
 * Deployment (Heroku, AWS, DigitalOcean, etc)
 * Comentar tus cambios (Git)
