@@ -28,11 +28,15 @@ El back end es un REST API service que tiene las siguientes rutas
 
 https://documenter.getpostman.com/view/3540797/S1EJW19p
 
-Hay un usuario con el que se puede acceder a la parte privada de la api que es 
-usuario/mail:challenge@n12.mx
-pass: Challenge19
- 
+Pueden usar postman para generar un usario, después activarlo o hacerlo directo desde la interfaz que van a crear.
 
+##Instrucciones 
+
+Necesitan clonar este repositorio, después hacer un branch con su nombre p.ej. "fulanodetal" y consumir la api que está publicada en 
+
+https://challenge-n12.herokuapp.com/api/v1
+
+En la documentación que está arriba encuentran las rutas disponibles públicas y privadas. Ya hay 3 artículos publicados, 2 privados y un público para que puedan construir el frente con algo de información en la base de datos
 
 
  
