@@ -3,7 +3,7 @@
 ## Objetivo
 
 Crear una interfaz con react y cualquier otra herramienta que les parezca adecuada para la tarea. 
-La elección es libre, así como el patrón de diseño de componentes, librerías de de componentes, estilos etc, configuración propia, CRA, react-router. 
+La elección es libre, así como el patrón de diseño de componentes, bibliotecas de componentes (Bootstrap, SemanticUI, UIKit, MaterialUI), estilos (css, sass, less), manejo de estado (Redux, Flux, Mobx). configuración propia (Webpack, CRA, Gulp), react-router. 
 
 La interfaz tiene que tener los siguientes elementos 
 
